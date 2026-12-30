@@ -102,6 +102,7 @@ Connect to Ollama, llama.cpp, or any OpenAI-compatible endpoint.
 
 ## Local-first RAG, knowledge & agents
 
+- [JDE](https://github.com/Titanium-Devops/jde) ![](https://shvyac.github.io/b/Titanium-Devops/jde.svg) - TypeScript library and MCP server that checks agent completion claims against task parts and receipts, using a local Jebadiah decision model by default.
 - [PrivateGPT](https://github.com/zylon-ai/private-gpt) ![](https://shvyac.github.io/b/zylon-ai/private-gpt.svg) - API layer for private AI apps on local models: RAG, tools, MCP, text-to-SQL.
 - [Khoj](https://khoj.dev/) ![](https://shvyac.github.io/b/khoj-ai/khoj.svg) - Self-hostable AI second brain over your docs and the web; works with local LLMs (Khoj Cloud was sunset in April 2026; no commits since August 2026). ([GitHub](https://github.com/khoj-ai/khoj))
 - [Langchain-Chatchat](https://github.com/chatchat-space/Langchain-Chatchat) ![](https://shvyac.github.io/b/chatchat-space/Langchain-Chatchat.svg) - Local knowledge-base RAG and agent app (ChatGLM, Qwen, Llama; Chinese-oriented).

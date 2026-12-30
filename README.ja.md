@@ -102,6 +102,7 @@ Ollama、llama.cpp、各種 OpenAI 互換エンドポイントにつないで使
 
 ## ローカルファーストな RAG・ナレッジ・エージェント
 
+- [JDE（英語）](https://github.com/Titanium-Devops/jde) ![](https://shvyac.github.io/b/Titanium-Devops/jde.svg) - エージェントの完了報告をタスクの各項目と実行記録に照らして確認する TypeScript ライブラリと MCP サーバー。既定ではローカルの Jebadiah 意思決定モデルを使用。
 - [PrivateGPT（英語）](https://github.com/zylon-ai/private-gpt) ![](https://shvyac.github.io/b/zylon-ai/private-gpt.svg) - ローカルモデルでプライベート AI アプリを作るための API 基盤（RAG、ツール、MCP、Text-to-SQL）。
 - [Khoj（英語）](https://khoj.dev/) ![](https://shvyac.github.io/b/khoj-ai/khoj.svg) - 手元の文書や Web をもとに答えるセルフホスト可能な「AI セカンドブレイン」。ローカル LLM にも対応（クラウド版 Khoj Cloud は 2026年4月に終了。2026年8月以降コミットなし）。（[GitHub](https://github.com/khoj-ai/khoj)）
 - [Langchain-Chatchat（中国語／英語）](https://github.com/chatchat-space/Langchain-Chatchat) ![](https://shvyac.github.io/b/chatchat-space/Langchain-Chatchat.svg) - ローカルナレッジベースの RAG／エージェントアプリ（ChatGLM、Qwen、Llama。中国語圏向け）。
