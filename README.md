@@ -95,6 +95,7 @@ Connect to Ollama, llama.cpp, or any OpenAI-compatible endpoint.
 - [Open WebUI](https://openwebui.com/) ![](https://shvyac.github.io/b/open-webui/open-webui.svg) - Feature-rich self-hosted web UI for Ollama and OpenAI-compatible APIs (RAG, MCP). ([GitHub](https://github.com/open-webui/open-webui))
 - [LobeHub](https://github.com/lobehub/lobehub) ![](https://shvyac.github.io/b/lobehub/lobehub.svg) - Agent workspace / chat UI (formerly Lobe Chat) supporting local and cloud models.
 - [Cherry Studio](https://github.com/CherryHQ/cherry-studio) ![](https://shvyac.github.io/b/CherryHQ/cherry-studio.svg) - Desktop AI client with assistants and agents; works with Ollama and other providers.
+- [Orkas](https://github.com/Orkas-AI/Orkas) ![](https://shvyac.github.io/b/Orkas-AI/Orkas.svg) - Local-first desktop agent workspace (MIT) for macOS and Windows; connect compatible local or remote model endpoints and coordinate specialist work over project files. Model setup is separate.
 - [Chatbox](https://github.com/chatboxai/chatbox) ![](https://shvyac.github.io/b/chatboxai/chatbox.svg) - Cross-platform AI client with Ollama support.
 - [SillyTavern](https://github.com/SillyTavern/SillyTavern) ![](https://shvyac.github.io/b/SillyTavern/SillyTavern.svg) - LLM front-end for power users (character / role-play oriented).
 

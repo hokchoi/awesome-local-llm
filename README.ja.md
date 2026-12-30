@@ -95,6 +95,7 @@ Ollama、llama.cpp、各種 OpenAI 互換エンドポイントにつないで使
 - [Open WebUI（英語）](https://openwebui.com/) ![](https://shvyac.github.io/b/open-webui/open-webui.svg) - Ollama や OpenAI 互換 API 向けの高機能なセルフホスト Web UI（RAG、MCP 対応）。（[GitHub](https://github.com/open-webui/open-webui)）
 - [LobeHub（英語）](https://github.com/lobehub/lobehub) ![](https://shvyac.github.io/b/lobehub/lobehub.svg) - ローカル／クラウド両対応のエージェントワークスペース兼チャット UI（旧 Lobe Chat）。
 - [Cherry Studio（英語）](https://github.com/CherryHQ/cherry-studio) ![](https://shvyac.github.io/b/CherryHQ/cherry-studio.svg) - アシスタントやエージェント機能を備えたデスクトップ AI クライアント。Ollama などに対応。
+- [Orkas（英語）](https://github.com/Orkas-AI/Orkas) ![](https://shvyac.github.io/b/Orkas-AI/Orkas.svg) - macOS／Windows 向けのローカルファーストなデスクトップ型エージェントワークスペース（MIT）。互換性のあるローカル／リモートのモデル接続先を設定し、プロジェクトのファイルを基に専門エージェントの作業をまとめる。モデル環境は別途設定。
 - [Chatbox（英語）](https://github.com/chatboxai/chatbox) ![](https://shvyac.github.io/b/chatboxai/chatbox.svg) - Ollama に対応したクロスプラットフォームの AI クライアント。
 - [SillyTavern（英語）](https://github.com/SillyTavern/SillyTavern) ![](https://shvyac.github.io/b/SillyTavern/SillyTavern.svg) - 上級者向けの LLM フロントエンド（キャラクター／ロールプレイ向け）。
 
