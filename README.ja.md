@@ -84,6 +84,8 @@
 - [textgen（旧 text-generation-webui）（英語）](https://github.com/oobabooga/textgen) ![](https://shvyac.github.io/b/oobabooga/textgen.svg) - ローカル LLM 用のオープンソースデスクトップアプリ。OpenAI／Anthropic 互換 API 付き。
 - [AnythingLLM（英語）](https://anythingllm.com/) ![](https://shvyac.github.io/b/Mintplex-Labs/anything-llm.svg) - RAG とエージェント機能を備えたローカルファーストのデスクトップ／セルフホストアプリ。（[GitHub](https://github.com/Mintplex-Labs/anything-llm)）
 
+- [Ergo（英語）](https://github.com/tudor-22/Ergo) ![](https://shvyac.github.io/b/tudor-22/Ergo.svg) - チャット、コーディング、ディープリサーチ、ブラウザ自動化に使えるローカルファーストのデスクトップ AI ワークスペース。ローカル LLM（Ollama、LM Studio、llama.cpp、vLLM）またはクラウドプロバイダーを実行でき、コンピューター操作、永続メモリ、MCP に対応（macOS、Apache-2.0）。
+
 ---
 
 ## チャット UI・フロントエンド

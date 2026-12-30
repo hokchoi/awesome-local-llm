@@ -85,7 +85,7 @@ All-in-one apps for downloading models and chatting offline.
 - [textgen (formerly text-generation-webui)](https://github.com/oobabooga/textgen) ![](https://shvyac.github.io/b/oobabooga/textgen.svg) - Open-source desktop app for local LLMs with OpenAI / Anthropic-compatible API.
 - [AnythingLLM](https://anythingllm.com/) ![](https://shvyac.github.io/b/Mintplex-Labs/anything-llm.svg) - Local-first desktop / self-hosted app with RAG and agents. ([GitHub](https://github.com/Mintplex-Labs/anything-llm))
 
-- [Ergo](https://github.com/tudor-22/Ergo) ![GitHub stars](https://img.shields.io/github/stars/tudor-22/Ergo?style=flat&label=%E2%AD%90) ![Last commit](https://img.shields.io/github/last-commit/tudor-22/Ergo?style=flat) - Local-first desktop AI workspace for chat, coding, deep research and browser automation; run local LLMs (Ollama, LM Studio, llama.cpp, vLLM) or cloud providers, with computer use, persistent memory and MCP support (macOS; Apache-2.0). ([GitHub](https://github.com/tudor-22/Ergo))
+- [Ergo](https://github.com/tudor-22/Ergo) ![](https://shvyac.github.io/b/tudor-22/Ergo.svg) - Local-first desktop AI workspace for chat, coding, deep research and browser automation; run local LLMs (Ollama, LM Studio, llama.cpp, vLLM) or cloud providers, with computer use, persistent memory and MCP support (macOS; Apache-2.0).
 ---
 
 ## Chat UIs & front-ends
