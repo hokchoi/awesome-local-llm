@@ -127,7 +127,7 @@ Ollama、llama.cpp、各種 OpenAI 互換エンドポイントにつないで使
 - [LLM Memory Calculator](https://nocthost.com/tools/llm-memory-calculator) - Ollama 向けのブラウザ計算機。モデル、量子化、コンテキスト長ごとに RAM と VRAM を見積もり、CPU のみで実行する場合の RAM にも対応（クローズドソース）。
 - [llama-swap（英語）](https://github.com/mostlygeek/llama-swap) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/mostlygeek/llama-swap.svg) - llama.cpp など任意のローカル推論サーバーの前段に置き、リクエストに応じてモデルを自動で切り替える OpenAI 互換プロキシ。
 - [Hugging Face Hub（英語）](https://huggingface.co/models) - オープンモデルの主な入手先（GGUF、MLX、AWQ／GPTQ 版などで検索）。
-- [LocalForge（英語）](https://localai.hexmobius.com/en?utm_source=github&utm_medium=awesome_list&utm_campaign=shvyac_awesome_local_llm) - ローカルモデルやマシンを選ぶための意思決定リファレンス。メモリ適合、実用コンテキスト、第三者が実測した速度（量子化・ランタイム・同時実行数つき）、不明点を分けて示し、デプロイ用コマンドを提示します。自前の検証機は持たず、独自の速度値も公開しません。
+- [LocalForge（英語）](https://localai.hexmobius.com/en) - ローカルモデルやマシンを選ぶための意思決定リファレンス。メモリ適合、実用コンテキスト、第三者が実測した速度（量子化・ランタイム・同時実行数つき）、不明点を分けて示し、デプロイ用コマンドを提示します。自前の検証機は持たず、独自の速度値も公開しません。
 
 ---
 
