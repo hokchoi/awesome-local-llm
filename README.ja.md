@@ -122,6 +122,7 @@ Ollama、llama.cpp、各種 OpenAI 互換エンドポイントにつないで使
 
 - [whichllm（英語）](https://github.com/Andyyyy64/whichllm) ![](https://shvyac.github.io/b/Andyyyy64/whichllm.svg) - 手元のハードで動き、最も性能が出るローカル LLM を最新ベンチマークで選んでくれるツール。
 - [quantized.uk](https://quantized.uk/tools/vram-calc/) - ローカル LLM 向けブラウザ VRAM / 速度計算機。正確な GGUF バイト数、hybrid-attention KV、MoE `--n-cpu-moe` オフロード、マルチ GPU。llama.cpp 実測で校正。
+- [LLM Memory Calculator](https://nocthost.com/tools/llm-memory-calculator) - Ollama 向けのブラウザ計算機。モデル、量子化、コンテキスト長ごとに RAM と VRAM を見積もり、CPU のみで実行する場合の RAM にも対応（クローズドソース）。
 - [llama-swap（英語）](https://github.com/mostlygeek/llama-swap) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/mostlygeek/llama-swap.svg) - llama.cpp など任意のローカル推論サーバーの前段に置き、リクエストに応じてモデルを自動で切り替える OpenAI 互換プロキシ。
 - [Hugging Face Hub（英語）](https://huggingface.co/models) - オープンモデルの主な入手先（GGUF、MLX、AWQ／GPTQ 版などで検索）。
 

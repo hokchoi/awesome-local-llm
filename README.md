@@ -123,6 +123,7 @@ Connect to Ollama, llama.cpp, or any OpenAI-compatible endpoint.
 
 - [whichllm](https://github.com/Andyyyy64/whichllm) ![](https://shvyac.github.io/b/Andyyyy64/whichllm.svg) - Finds the local LLM that runs and performs best on your hardware, ranked by recent benchmarks.
 - [quantized.uk](https://quantized.uk/tools/vram-calc/) - Browser VRAM & speed calculator for local LLMs: exact GGUF bytes, hybrid-attention KV cache, MoE `--n-cpu-moe` offload, multi-GPU sizing; calibrated on real llama.cpp runs.
+- [LLM Memory Calculator](https://nocthost.com/tools/llm-memory-calculator) - Browser calculator for Ollama RAM and VRAM by model, quantization, and context length, including CPU-only estimates (closed source).
 - [llama-swap](https://github.com/mostlygeek/llama-swap) ![](https://shvyac.github.io/b/new.svg) ![](https://shvyac.github.io/b/mostlygeek/llama-swap.svg) - OpenAI-compatible proxy that hot-swaps models on demand in front of llama.cpp or any local inference server.
 - [Hugging Face Hub](https://huggingface.co/models) - Main source of open model weights (search for GGUF, MLX, or AWQ / GPTQ variants).
 
